@@ -1,14 +1,14 @@
 {
-  "checked_at_utc": "2026-12-28T13:21:27.782073+00:00",
+  "checked_at_utc": "2026-12-29T12:46:20.451095+00:00",
   "counts": {
-    "IT": 239,
-    "ES": 166,
-    "WORLD": 89
+    "IT": 245,
+    "ES": 168,
+    "WORLD": 88
   },
   "verified_counts": {
-    "IT": 209,
-    "ES": 166,
-    "WORLD": 89
+    "IT": 212,
+    "ES": 168,
+    "WORLD": 88
   },
   "access_limited_included": [
     "Rai 1",
@@ -39,8 +39,11 @@
     "Mediaset Extra",
     "Rai Scuola",
     "Rai Sport",
+    "Radio 105 TV",
     "R101 TV",
-    "Rai Radio 2 Visual Radio"
+    "Rai Radio 2 Visual Radio",
+    "Radio Montecarlo TV",
+    "Virgin Radio TV"
   ],
   "verification": "Verified entries: HLS manifest, variant and sample media bytes. Official Rai/Mediaset HTTP 403/451 entries are included but NOT playback-verified. No territorial or full playback guarantee.",
   "channels": [
@@ -568,8 +571,9 @@
       "country": "IT",
       "lcn": 62,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "<urlopen error timed out>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "SuperTennis",
@@ -586,8 +590,9 @@
       "country": "IT",
       "lcn": 65,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "<urlopen error timed out>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "Radio 105 TV",
@@ -595,9 +600,9 @@
       "country": "IT",
       "lcn": 66,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": true,
-      "detail": "HLS manifest and media segment reachable",
-      "included_reason": "verified"
+      "available": false,
+      "detail": "HTTP Error 451: Unavailable For Legal Reasons",
+      "included_reason": "official_access_limited_not_verified"
     },
     {
       "name": "R101 TV",
@@ -735,8 +740,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "<urlopen error [Errno 111] Connection refused>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "Radio Montecarlo TV",
@@ -744,9 +750,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": true,
-      "detail": "HLS manifest and media segment reachable",
-      "included_reason": "verified"
+      "available": false,
+      "detail": "Variants unavailable: HTTP Error 451: Unavailable For Legal Reasons; HTTP Error 451: Unavailable For Legal Reasons; HTTP Error 451: Unavailable For Legal Reasons",
+      "included_reason": "official_access_limited_not_verified"
     },
     {
       "name": "Virgin Radio TV",
@@ -754,9 +760,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": true,
-      "detail": "HLS manifest and media segment reachable",
-      "included_reason": "verified"
+      "available": false,
+      "detail": "Variants unavailable: HTTP Error 451: Unavailable For Legal Reasons; HTTP Error 451: Unavailable For Legal Reasons; HTTP Error 451: Unavailable For Legal Reasons",
+      "included_reason": "official_access_limited_not_verified"
     },
     {
       "name": "111 Tv",
@@ -1326,8 +1332,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "<urlopen error timed out>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "GO-TV Channel",
@@ -1477,8 +1484,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "Variants unavailable: <urlopen error timed out>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "Lira Tv",
@@ -2242,7 +2250,7 @@
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
       "available": false,
-      "detail": "<urlopen error timed out>"
+      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'streaming.softwarecreation.it'. (_ssl.c:1011)>"
     },
     {
       "name": "Rossini Tv",
@@ -2260,8 +2268,9 @@
       "country": "IT",
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
-      "available": false,
-      "detail": "HTTP Error 404: Not Found"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "RTC Telecalabria",
@@ -3009,7 +3018,7 @@
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
       "available": false,
-      "detail": "HTTP Error 404: Not Found"
+      "detail": "<urlopen error timed out>"
     },
     {
       "name": "Tele Tricolore",
@@ -3101,7 +3110,7 @@
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
       "available": false,
-      "detail": "Variants unavailable: <urlopen error timed out>"
+      "detail": "<urlopen error timed out>"
     },
     {
       "name": "Telecity Piemonte",
@@ -3110,7 +3119,7 @@
       "lcn": null,
       "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/lists/italy.md",
       "available": false,
-      "detail": "Variants unavailable: <urlopen error timed out>"
+      "detail": "<urlopen error timed out>"
     },
     {
       "name": "Telecity Valle D'Aosta",
@@ -3602,7 +3611,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai 2",
@@ -3612,7 +3621,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai 3",
@@ -3622,7 +3631,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai 4",
@@ -3632,7 +3641,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai 5",
@@ -3642,7 +3651,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Movie",
@@ -3652,7 +3661,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Premium",
@@ -3662,7 +3671,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Gulp",
@@ -3672,7 +3681,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Yoyo",
@@ -3682,7 +3691,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai News 24",
@@ -3692,7 +3701,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "Variants unavailable: Encrypted stream omitted; Encrypted stream omitted; Encrypted stream omitted"
     },
     {
       "name": "Rai Storia",
@@ -3702,7 +3711,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Scuola",
@@ -3712,7 +3721,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Sport",
@@ -3722,7 +3731,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai 4K",
@@ -3742,7 +3751,7 @@
       "user_agent": "HbbTV/1.6.1",
       "url": "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=raiplayappletv",
       "available": false,
-      "detail": "HTTP Error 503: Service Unavailable"
+      "detail": "'utf-8' codec can't decode byte 0x9a in position 27: invalid start byte"
     },
     {
       "name": "Rai Sudtirol",
@@ -4687,7 +4696,7 @@
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8",
       "available": false,
-      "detail": "HTTP Error 404: Not Found"
+      "detail": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "name": "Music TV Granada",
@@ -5032,8 +5041,9 @@
       "lcn": null,
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
-      "available": false,
-      "detail": "HTTP Error 404: Not Found"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "Canal 4 Mancha",
@@ -5610,9 +5620,8 @@
       "lcn": null,
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://5d776b1861da1.streamlock.net/piera/smil:piera.smil/playlist.m3u8",
-      "available": true,
-      "detail": "HLS manifest and media segment reachable",
-      "included_reason": "verified"
+      "available": false,
+      "detail": "Variants unavailable: HTTP Error 404: Not Found; HTTP Error 404: Not Found; HTTP Error 404: Not Found"
     },
     {
       "name": "etv",
@@ -5775,8 +5784,9 @@
       "lcn": null,
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
-      "available": false,
-      "detail": "HTTP Error 401: Unauthorized"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "La 8 Mediterráneo",
@@ -5784,8 +5794,9 @@
       "lcn": null,
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8",
-      "available": false,
-      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "available": true,
+      "detail": "HLS manifest and media segment reachable",
+      "included_reason": "verified"
     },
     {
       "name": "TeleElx",
@@ -6850,9 +6861,8 @@
       "lcn": null,
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
-      "available": true,
-      "detail": "HLS manifest and media segment reachable",
-      "included_reason": "verified"
+      "available": false,
+      "detail": "Variants unavailable: HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
     },
     {
       "name": "VizionPlus Albania",
@@ -7257,7 +7267,7 @@
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8",
       "available": false,
-      "detail": "<urlopen error [Errno 104] Connection reset by peer>"
+      "detail": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Canal 6 Honduras",
@@ -7306,7 +7316,7 @@
       "source": "https://www.tdtchannels.com/lists/tv.m3u8",
       "url": "https://streamwipr.pr/hls/stream/index.m3u8",
       "available": false,
-      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     },
     {
       "name": "TV Cultura Brasil PT",
